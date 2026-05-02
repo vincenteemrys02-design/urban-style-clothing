@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Urban Style Clothing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Urban Style Clothing</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About</a>
+        <a href="cart.html">Cart</a>
+    </nav>
+</header>
+
+<section class="about">
+    <h2>About Us</h2>
+
+    <p>
+        Urban Style Clothing is an online fashion store focused on modern and affordable streetwear.
+        The goal is to provide clean, simple designs that fit everyday use.
+    </p>
+
+    <p>
+        The website allows users to browse products, view details, and add items to a shopping cart.
+        Each page is designed for easy navigation with a consistent layout.
+    </p>
+
+    <p>
+        This project demonstrates basic web development skills including HTML structure, CSS styling,
+        and JavaScript features such as cart storage and form validation.
+    </p>
+</section>
+
+<section class="contact">
+    <h2>Contact Us</h2>
+
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Enter your name" required>
+        <br><br>
+        <textarea id="message" placeholder="Enter your message" required></textarea>
+        <br><br>
+        <button type="submit">Submit</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Urban Style Clothing</p>
+</footer>
+
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    let name = document.getElementById("name").value;
+    let message = document.getElementById("message").value;
+
+    if (name === "" || message === "") {
+        alert("Please fill in all fields");
+    } else {
+        localStorage.setItem("contactName", name);
+        localStorage.setItem("contactMessage", message);
+        alert("Message submitted successfully");
+    }
+});
+</script>
+
+</body>
+</html>

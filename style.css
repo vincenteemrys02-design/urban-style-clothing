@@ -1,0 +1,68 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: black;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+.hero {
+    text-align: center;
+    padding: 40px;
+    background-color: #ddd;
+}
+
+.products {
+    text-align: center;
+    padding: 20px;
+}
+
+.item {
+    background: white;
+    margin: 10px auto;
+    padding: 15px;
+    width: 200px;
+    border-radius: 5px;
+}
+
+button {
+    padding: 8px;
+    background-color: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.subscribe {
+    text-align: center;
+    padding: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background: black;
+    color: white;
+}.gallery {
+  text-align: center;
+  padding: 20px;
+}
+
+.gallery-item {
+  border: 1px solid #ccc;
+  margin: 15px auto;
+  padding: 15px;
+  width: 80%;
+  background-color: #ffffff;
+}
